@@ -1,0 +1,33 @@
+{
+  "appId": "com.blinkqr.app",
+  "appName": "BlinkQR",
+  "webDir": "dist",
+  "backgroundColor": "#07070A",
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#07070A",
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false,
+    "useLegacyBridge": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 500,
+      "launchAutoHide": true,
+      "backgroundColor": "#07070A",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false,
+      "splashFullScreen": false,
+      "splashImmersive": false
+    },
+    "StatusBar": {
+      "overlaysWebView": false,
+      "style": "DARK",
+      "backgroundColor": "#07070A"
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_blinkqr",
+      "iconColor": "#8B5CF6"
+    }
+  }
+}
